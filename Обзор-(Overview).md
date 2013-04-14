@@ -6,8 +6,8 @@ Angular это то, чем был бы HTML, будь он предназнач
 
 Несоответствия между динамическими приложениями и статическими документами часто решаются следующими способами:
 
-library - a collection of functions which are useful when writing web apps. Your code is in charge and it calls into the library when it sees fit. E.g., jQuery.
-frameworks - a particular implementation of a web application, where your code fills in the details. The framework is in charge and it calls into your code when it needs something app specific. E.g., knockout, sproutcore, etc.
+* **библиотеки** - коллекции функций, которые часто используются при создании веб приложений. Вы расширяете свой код и вызываете функции из библиотеки, когда считаете это необходимым. Например, jQuery;
+* **фреймворки** - определенные реализации веб-приложений, где ваш код детализирует логику. Фреймворк берет на себя управление и вызывает ваш код в тех случаях, когда ему необходимо сделать что-то специфичное для приложения. Примеры: knockout, sproutcore и т. д.
 Angular takes another approach. It attempts to minimize the impedance mismatch between document centric HTML and what an application needs by creating new HTML constructs. Angular teaches the browser new syntax through a construct we call directives. Examples include:
 
 Data binding as in {{}}.
