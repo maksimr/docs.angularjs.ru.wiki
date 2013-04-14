@@ -17,8 +17,8 @@ Angular предлагает другой подход. Он пытается с
 * Связывать код с DOM элементами.
 * Группировка HTML в повторно используемые компоненты.
 
-# End-to-end solution
-Angular tries to be an end-to-end solution, when building a web application. This means it is not a single piece in an overall puzzle of building a web application, but an end-to-end solution. This makes Angular opinionated about how a CRUD application should be built. But while it is opinionated, it also tries to make sure that its opinion is just a starting point, which you can easily change. Angular comes with the following out-of-the-box:
+# Конечное решение
+При построении веб приложений Angular позиционирует себя как комплексное решением. Это означает, что он не отдельная часть общей головоломки построения веб приложения, но является комплексным решением. Это дает право Angular указывать на то, как должны строиться CRUD приложения. Но, в то же время, он пытается убедиться, что его мнение по этому поводу - лишь отправная точка, которую Вы можете легко изменить. Из коробки Angular поставляется со следующим:
 
 Everything you need to build a CRUD app in a cohesive set: data-binding, basic templating directives, form validation, routing, deep-linking, reusable components, dependency injection.
 Testability story: unit-testing, end-to-end testing, mocks, test harnesses.
