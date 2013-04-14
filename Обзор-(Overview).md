@@ -22,16 +22,17 @@ Angular предлагает другой подход. Он пытается с
 # Конечное решение
 При построении веб приложений Angular позиционирует себя как комплексное решением. Это означает, что он не отдельная часть общей головоломки построения веб приложения, но является комплексным решением. Это дает право Angular указывать на то, как должны строиться CRUD приложения. Но, в то же время, он пытается убедиться, что его мнение по этому поводу - лишь отправная точка, которую Вы можете легко изменить. Из коробки Angular поставляется со следующим:
 
-Everything you need to build a CRUD app in a cohesive set: data-binding, basic templating directives, form validation, routing, deep-linking, reusable components, dependency injection.
-Testability story: unit-testing, end-to-end testing, mocks, test harnesses.
-Seed application with directory layout and test scripts as a starting point.
-Angular Sweet Spot
-Angular simplifies application development by presenting a higher level of abstraction to the developer. Like any abstraction, it comes at a cost of flexibility. In other words not every app is a good fit for Angular. Angular was built for the CRUD application in mind. Luckily CRUD applications represent at least 90% of the web applications. But to understand what Angular is good at one also has to understand when an app is not a good fit for Angular.
+* Все, что Вам нужно при построении CRUD приложения - это связка из привязки данных, основных директив шаблонов, валидации форм, маршрутизации, deep-linking, повторно применяемых компонентов, внедрения зависимостей.
+* Тестирование: модульные(unit) тесты, end-to-end тесты, моки, test harnesses.
+* Начальное приложение со структурой директорий и скриптом тестирования в качестве отправной точки.
 
-Games, and GUI editors are examples of very intensive and tricky DOM manipulation. These kinds of apps are different from CRUD apps, and as a result are not a good fit for Angular. In these cases using something closer to bare metal such as jQuery may be a better fit.
+# Angular Sweet Spot
+Angular упрощает разработку приложений предоставляя разработчику более высокий уровень абстракции. Как за любую абстракцию, за это приходится платить гибкостью. Другими словами, Angular подойдет не для каждого приложения. Angular создавался для CRUD приложений. К счастью, CRUD приложения составляют как минимум 90% всех веб приложений. Но важно понимать, когда Angular будет хорошим выбором, а когда - не очень.
 
-An Introductory Angular Example
-Below is a typical CRUD application which contains a form. The form values are validated, and are used to compute the total, which is formatted to a particular locale. These are some common concepts which the application developer may face:
+Игры и редакторы интерфейса - это яркие примеры очень интенсивных и сложных манипуляций с DOM. Эти виды приложений отличаются от CRUD приложений, и, как результат, не подходят для Angular. В этом случае что-то более близкое к железу, как, например, jQuery, может быть гораздо лучшим вариантом.
+
+# Вводный пример Angular
+Ниже представлено типичное CRUD приложение с формой. Значения из формы проходят проверку и используются для формирования результата, который приводится к определенной локали. Вот базовые концепции, с которыми может столкнуться разработчик приложения:
 
 attaching data-model to the UI.
 writing, reading and validating user input.
