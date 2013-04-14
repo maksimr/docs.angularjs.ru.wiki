@@ -8,14 +8,16 @@ Angular это то, чем был бы HTML, будь он предназнач
 
 * **библиотеки** - коллекции функций, которые часто используются при создании веб приложений. Вы расширяете свой код и вызываете функции из библиотеки, когда считаете это необходимым. Например, jQuery;
 * **фреймворки** - определенные реализации веб-приложений, где ваш код детализирует логику. Фреймворк берет на себя управление и вызывает ваш код в тех случаях, когда ему необходимо сделать что-то специфичное для приложения. Примеры: knockout, sproutcore и т. д.
-Angular takes another approach. It attempts to minimize the impedance mismatch between document centric HTML and what an application needs by creating new HTML constructs. Angular teaches the browser new syntax through a construct we call directives. Examples include:
 
-Data binding as in {{}}.
-DOM control structures for repeating/hiding DOM fragments.
-Support for forms and form validation.
-Attaching code-behind to DOM elements.
-Grouping of HTML into reusable components.
-End-to-end solution
+Angular предлагает другой подход. Он пытается свести к минимуму несоответствие между документо-центричным HTML и потребностями приложения путем создания новых HTML-конструкций. Angular обучает браузер новому синтаксису с помощью конструкций, называемых директивами. Можно привести следующие примеры: 
+
+* Биндинги данных в форме {{}}
+* Управление структурами DOM для повторяющихся/скрываемых фрагментов DOM.
+* Поддержка форм и проверок форм.
+* Attaching code-behind to DOM elements.
+* Группировка HTML в повторно используемые компоненты.
+
+# End-to-end solution
 Angular tries to be an end-to-end solution, when building a web application. This means it is not a single piece in an overall puzzle of building a web application, but an end-to-end solution. This makes Angular opinionated about how a CRUD application should be built. But while it is opinionated, it also tries to make sure that its opinion is just a starting point, which you can easily change. Angular comes with the following out-of-the-box:
 
 Everything you need to build a CRUD app in a cohesive set: data-binding, basic templating directives, form validation, routing, deep-linking, reusable components, dependency injection.
