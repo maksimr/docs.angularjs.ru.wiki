@@ -1,4 +1,6 @@
-## Что такое Angular?
+.
+
+# Что такое Angular?
 
 AngularJS — структурированный фреймворк для динамических web-приложений. Позволяет использовать HTML в качестве языка шаблонов, а так же расширять HTML-синтаксис, чтобы код вашего приложения выглядел кратко и лаконично. Используя Data-binding и Dependency injection (идущие из коробки), вы так же уменьшаете количество своего кода. И все это на браузерном JavaScript и работает с любой серверной технологией.
 
@@ -35,3 +37,5 @@ attaching data-model to the UI.
 writing, reading and validating user input.
 computing new values based on the model.
 formatting output in a user specific locale.
+
+@tamtakoe 
