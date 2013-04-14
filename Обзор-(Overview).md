@@ -34,9 +34,55 @@ Angular упрощает разработку приложений предос�
 # Вводный пример Angular
 Ниже представлено типичное CRUD приложение с формой. Значения из формы проходят проверку и используются для формирования результата, который приводится к определенной локали. Вот базовые концепции, с которыми может столкнуться разработчик приложения:
 
-attaching data-model to the UI.
-writing, reading and validating user input.
-computing new values based on the model.
-formatting output in a user specific locale.
+* привязка модели данных к UI.
+* запись, чтение и проверка пользовательского ввода.
+* расчет новых значений на основе модели.
+* formatting output in a user specific locale.
+
+*index.html*
+```html
+<!doctype html>
+<html ng-app>
+  <head>
+    <script src="http://code.angularjs.org/1.0.6/angular.min.js"></script>
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div ng-controller="InvoiceCntl">
+      <b>Invoice:</b>
+      <br>
+      <br>
+      <table>
+       <tr><td>Quantity</td><td>Cost</td></tr>
+       <tr>
+         <td><input type="integer" min="0" ng-model="qty" required ></td>
+         <td><input type="number" ng-model="cost" required ></td>
+       </tr>
+      </table>
+      <hr>
+      <b>Total:</b> {{qty * cost | currency}}
+    </div>
+  </body>
+</html>
+```
+
+*script.js*
+```javascript
+function InvoiceCntl($scope) {
+  $scope.qty = 1;
+  $scope.cost = 19.95;
+}
+```
+
+*End to end test*
+```javascript
+it('should show of angular binding', function() {
+  expect(binding('qty * cost')).toEqual('$19.95');
+  input('qty').enter('2');
+  input('cost').enter('5.00');
+  expect(binding('qty * cost')).toEqual('$10.00');
+});
+```
+
 
 @tamtakoe 
